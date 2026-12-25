@@ -1,0 +1,6 @@
+{
+  "name": "FleetLine",
+  "description": "A centralized Fleet Management System for managing vehicles, drivers, maintenance schedules, and trips with SQLite persistence and REST APIs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
